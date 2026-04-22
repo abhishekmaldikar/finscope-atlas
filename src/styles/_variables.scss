@@ -1,4 +1,29 @@
+// Breakpoints
 $mobile: 480px;
 $tablet: 768px;
 $laptop: 1024px;
 $desktop: 1280px;
+
+// Colors - Modern Financial Dashboard
+$primary-blue: #1e40af;
+$primary-dark: #0f172a;
+$primary-light: #f8fafc;
+$border-light: #e2e8f0;
+$text-primary: #0f172a;
+$text-secondary: #64748b;
+$text-light: #f8fafc;
+$bg-white: #ffffff;
+$bg-light: #f1f5f9;
+$success: #10b981;
+$warning: #f59e0b;
+$error: #ef4444;
+$info: #3b82f6;
+
+// Sidebar
+$sidebar-bg: $primary-blue;
+$sidebar-text: $text-light;
+
+// Cards & Elements
+$card-bg: $bg-white;
+$card-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+$card-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.15);
